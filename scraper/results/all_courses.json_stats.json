@@ -1,12 +1,12 @@
 {
-  "total_requested": 7482,
-  "successful": 7473,
+  "total_requested": 9998,
+  "successful": 9989,
   "parse_failed": 9,
   "not_found": 0,
   "failed": 0,
-  "elapsed_time": 295.37852454185486,
-  "courses_per_second": 25.330209809954574,
-  "timestamp": "2026-12-15T08:28:39.150483",
-  "unique_courses": 7006,
-  "duplicates_removed": 476
+  "elapsed_time": 472.0013153553009,
+  "courses_per_second": 21.18214436007231,
+  "timestamp": "2026-12-16T05:07:11.708087",
+  "unique_courses": 9088,
+  "duplicates_removed": 910
 }
