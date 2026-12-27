@@ -4,9 +4,9 @@
   "parse_failed": 9,
   "not_found": 0,
   "failed": 0,
-  "elapsed_time": 477.6359474658966,
-  "courses_per_second": 20.9301666950304,
-  "timestamp": "2026-12-26T16:56:39.726619",
+  "elapsed_time": 739.7184455394745,
+  "courses_per_second": 13.514601481526146,
+  "timestamp": "2026-12-27T17:31:39.913465",
   "unique_courses": 9087,
   "duplicates_removed": 910
 }
